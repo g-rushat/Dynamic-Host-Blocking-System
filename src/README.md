@@ -1,6 +1,6 @@
 # Source Code
 
-Contains the main implementation of the Dynamic Host Blocking System.
+Contains the main implementation of the Dynamic Host Blocking System
 
 ## Components
 
