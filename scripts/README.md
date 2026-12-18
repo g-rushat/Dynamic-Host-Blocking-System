@@ -1,6 +1,6 @@
 # Launch Scripts
 
-Contains shell scripts for starting individual components of the Dynamic Host Blocking System.
+Contains shell scripts for starting individual components of the Dynamic Host Blocking System
 
 | Script | Purpose |
 |---|---|
